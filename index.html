@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Chance Lab — Probability &amp; Statistics, made playable</title>
+<meta name="description" content="An interactive lab for learning the entire Probability &amp; Statistics course — counting, probability, Bayes, random variables, distributions and more." />
+
+<!-- Fonts: Syne (display), Spline Sans (body), JetBrains Mono (numbers/code) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Spline+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<!-- KaTeX for beautiful math -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous" />
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- atmospheric background layers -->
+<div class="bg-layer" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+  <canvas id="particles"></canvas>
+  <div class="bg-grain"></div>
+</div>
+
+<!-- progress rail -->
+<div class="scroll-rail" aria-hidden="true"><div class="scroll-rail-fill" id="scrollFill"></div></div>
+
+<!-- top bar -->
+<header class="topbar">
+  <a href="#home" class="brand" data-link>
+    <span class="brand-mark" id="brandDie">⚄</span>
+    <span class="brand-text">THE CHANCE LAB</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <nav class="topnav" id="topnav"></nav>
+  <div class="topbar-meta">
+    <span class="prog-chip"><span id="progPct">0</span><span class="prog-unit">% explored</span></span>
+  </div>
+</header>
+
+<!-- side drawer nav (mobile + desktop sidebar) -->
+<aside class="sidebar" id="sidebar"></aside>
+<div class="sidebar-scrim" id="sidebarScrim"></div>
+
+<main id="app">
+  <!-- views injected here -->
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <span>Built from the Newton School of Technology P&amp;S lecture &amp; lab sheets.</span>
+    <span class="foot-dot">•</span>
+    <span>Roll. Flip. Understand.</span>
+    <button class="reset-prog" id="resetProg">reset progress</button>
+  </div>
+</footer>
+
+<!-- scripts (plain scripts so it runs from file://) -->
+<script src="js/content.js"></script>
+<script src="js/widgets.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
